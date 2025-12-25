@@ -1,0 +1,68 @@
+{
+  "identity": {
+    "company_name": "Stripe | Financial Infrastructure to Grow Your Revenue",
+    "website": "https://stripe.com",
+    "tagline": "inferred_from_text"
+  },
+  "business_summary": {
+    "what_they_do": "Stripe | Financial Infrastructure to Grow Your Revenue Stripe logo Products Solutions Developers Resources Pricing Support Contact sales Open mobile navigation Stripe logo Back Close mobile navigation Products Solutions Developers Resources Pricing Support Sign in Global payments Payments Payments Online payments Payment Links No-code payments Checkout Pre-built payment form Elements Flexible UI c...",
+    "primary_offerings": "inferred_from_text",
+    "target_segments": "not_found"
+  },
+  "evidence": {
+    "key_pages_detected": [
+      "https://stripe.com",
+      "https://stripe.com/industries/insurance",
+      "https://stripe.com/in/contact/sales",
+      "https://stripe.com/industries/nonprofits",
+      "https://stripe.com/in/pricing",
+      "https://stripe.com/industries/media-entertainment",
+      "https://stripe.com/in/jobs",
+      "https://stripe.com/industries/retail",
+      "https://stripe.com/industries/travel"
+    ],
+    "signals": {
+      "clients": "not_found",
+      "case_studies": "not_found",
+      "certifications_awards": "not_found"
+    },
+    "social_links": []
+  },
+  "contact_location": {
+    "emails": [
+      "navin.grawal@example.com",
+      "navodita.grawal@example.com",
+      "accommodations@stripe.com",
+      "candidatefeedback-applications@stripe.com",
+      "sales@stripe.com"
+    ],
+    "phones": [
+      "9812647081",
+      "051465070823",
+      "1234 1234 1234 1234"
+    ],
+    "address": "not_found",
+    "contact_page": "https://stripe.com/in/contact/sales"
+  },
+  "team_hiring": {
+    "careers_page": "https://stripe.com/in/jobs",
+    "roles_mentioned": "not_extracted"
+  },
+  "metadata": {
+    "timestamp": "2025-12-25T06:21:44.047759",
+    "pages_visited": [
+      "https://stripe.com/industries/media-entertainment",
+      "https://stripe.com/industries/retail",
+      "https://stripe.com/industries/nonprofits",
+      "https://stripe.com/industries/insurance",
+      "https://stripe.com/in/pricing",
+      "https://stripe.com/industries/travel",
+      "https://stripe.com/in/contact/sales",
+      "https://stripe.com/in/jobs",
+      "https://stripe.com"
+    ],
+    "errors": [
+      "none"
+    ]
+  }
+}

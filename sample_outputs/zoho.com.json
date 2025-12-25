@@ -1,0 +1,50 @@
+{
+  "identity": {
+    "company_name": "Zoho | Cloud Software Suite for Businesses",
+    "website": "https://www.zoho.com",
+    "tagline": "inferred_from_text"
+  },
+  "business_summary": {
+    "what_they_do": "Zoho | Cloud Software Suite for Businesses Your life's work, powered by our life's work A unique and powerful software suite to transform the way you work. Designed for businesses of all sizes, built by a company that values your privacy. Get Started For Free Access your apps Featured apps CRM Comprehensive CRM platform for customer-facing teams. Mail Secure email service for your business. Books ...",
+    "primary_offerings": "inferred_from_text",
+    "target_segments": "not_found"
+  },
+  "evidence": {
+    "key_pages_detected": [
+      "https://www.zoho.com",
+      "https://www.zoho.com/aboutus.html?src=zindex",
+      "https://www.zoho.com/all-products.html?src=zindex"
+    ],
+    "signals": {
+      "clients": "not_found",
+      "case_studies": "not_found",
+      "certifications_awards": "not_found"
+    },
+    "social_links": []
+  },
+  "contact_location": {
+    "emails": [
+      "not_found"
+    ],
+    "phones": [
+      "2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 2004 2003 2001 2000 1998 1996"
+    ],
+    "address": "not_found",
+    "contact_page": "not_found"
+  },
+  "team_hiring": {
+    "careers_page": "not_found",
+    "roles_mentioned": "not_extracted"
+  },
+  "metadata": {
+    "timestamp": "2025-12-25T06:25:25.748355",
+    "pages_visited": [
+      "https://www.zoho.com/aboutus.html?src=zindex",
+      "https://www.zoho.com/all-products.html?src=zindex",
+      "https://www.zoho.com"
+    ],
+    "errors": [
+      "none"
+    ]
+  }
+}
